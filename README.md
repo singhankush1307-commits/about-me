@@ -1,4 +1,4 @@
-👋I'm Ankush Kumar Singh
+👋I'm Ankush Singh
 MERN Stack Developer | B.Tech Computer Science & Engineering | AI Integration Enthusiast
 🚀 Passionate about building scalable, modern, and impactful digital solutions.
 
